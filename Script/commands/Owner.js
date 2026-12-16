@@ -1,1 +1,147 @@
-const _0x3be6e7=_0x22b8;(function(_0x53fcb6,_0x1f0100){const _0x36725d=_0x22b8,_0xe9327f=_0x53fcb6();while(!![]){try{const _0x22c26b=parseInt(_0x36725d(0x1e7))/0x1+-parseInt(_0x36725d(0x1e1))/0x2+-parseInt(_0x36725d(0x1e2))/0x3*(-parseInt(_0x36725d(0x1ea))/0x4)+-parseInt(_0x36725d(0x1e8))/0x5*(-parseInt(_0x36725d(0x1e3))/0x6)+-parseInt(_0x36725d(0x1de))/0x7+parseInt(_0x36725d(0x1eb))/0x8*(-parseInt(_0x36725d(0x1e4))/0x9)+-parseInt(_0x36725d(0x1e5))/0xa*(-parseInt(_0x36725d(0x1e6))/0xb);if(_0x22c26b===_0x1f0100)break;else _0xe9327f['push'](_0xe9327f['shift']());}catch(_0x5ee9be){_0xe9327f['push'](_0xe9327f['shift']());}}}(_0x2977,0x8862d));const request=require(_0x3be6e7(0x1e0)),fs=require('fs-extra');function _0x22b8(_0x2589b5,_0x2d620e){_0x2589b5=_0x2589b5-0x1dd;const _0x297794=_0x2977();let _0x22b816=_0x297794[_0x2589b5];return _0x22b816;}module[_0x3be6e7(0x1ef)]['config']={'name':'owner','version':_0x3be6e7(0x1ec),'hasPermssion':0x0,'credits':'乛\x20M𝆠፝֟R\x20ཐི༏ཋྀ\x20JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐','description':_0x3be6e7(0x1ee),'commandCategory':_0x3be6e7(0x1e9),'usages':'','cooldowns':0x5,'dependencies':{'request':'','fs-extra':'','axios':''}},module[_0x3be6e7(0x1ef)]['run']=async function({api:_0x637d3a,event:_0x7a560b}){const _0x413fb4=_0x3be6e7,_0x121374=_0x413fb4(0x1f0),_0x4c30cd=__dirname+'/cache/owner.png';request(_0x121374)[_0x413fb4(0x1df)](fs['createWriteStream'](_0x4c30cd))['on']('close',()=>{const _0x419fc1=_0x413fb4;_0x637d3a[_0x419fc1(0x1ed)]({'body':'🌟\x20𝗢𝗪𝗡𝗘𝗥\x20𝗜𝗡𝗙𝗢\x20🌟\x0a\x0a👑\x20𝗡𝗔𝗠𝗘:\x20乛\x20M𝆠፝֟R\x20ཐི༏ཋྀ\x20JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐\x0a😻\x20𝗔𝗗𝗗𝗥𝗘𝗦𝗦:\x20মেয়েদের\x20মনে🙈\x0a💼\x20𝗣𝗥𝗢𝗙𝗘𝗦𝗦𝗜𝗢𝗡:\x20মেয়েদের\x20মন\x20জয়\x20করা😍\x0a🌐\x20𝗙𝗔𝗖𝗘𝗕𝗢𝗢𝗞:\x20আইডি\x20বেইচ্চা\x20খাইয়া\x20লাইছি😁\x0a💬\x20𝗠𝗘𝗦𝗦𝗘𝗡𝗚𝗘𝗥:\x20দিলে\x20Future\x20বউ\x20ধইরা\x20মারব😌\x0a📺\x20𝗬𝗢𝗨𝗧𝗨𝗕𝗘:\x20কবে\x20YouTubal\x20ছিলাম\x20😺\x0a📸\x20𝗜𝗡𝗦𝗧𝗔𝗚𝗥𝗔𝗠:\x20গরিব\x20বলে\x20ফেসবুক\x20চালাই\x20শুধু\x20🥺\x0a📱\x20𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣:\x20দিলে\x20আমার\x20আম্মু\x20বকা\x20দিবা\x20🤣\x0a🎵\x20𝗧𝗜𝗞𝗧𝗢𝗞:\x20সরি\x20আমি\x20প্রতিবন্ধী\x20না🥱\x0a👻\x20𝗦𝗡𝗔𝗣𝗖𝗛𝗔𝗧:\x20তোদের\x20মতো\x20কালা\x20নাকি\x20ফিল্টার\x20লাগামু🤭\x0a😎\x20𝗦𝗧𝗔𝗧𝗨𝗦:\x20Single\x20but\x20not\x20available\x20😌\x0a💔\x20𝗥𝗘𝗟𝗔𝗧𝗜𝗢𝗡𝗦𝗛𝗜𝗣:\x20হৃদয়\x20এখন\x20অফলাইন\x0a⚠️\x20𝗪𝗔𝗥𝗡𝗜𝗡𝗚:\x20বেশি\x20মেসেজ\x20দিলে\x20রিপ্লাই\x20পাওয়ার\x20সম্ভাবনা\x200.01%\x20😆\x0a⏰\x20𝗔𝗖𝗧𝗜𝗩𝗘:\x20যখন\x20WiFi\x20থাকে\x20তখন\x20😴\x0a💬\x20𝗤𝗨𝗢𝗧𝗘:\x20“আমি\x20সিরিয়াস\x20না,\x20কিন্তু\x20ফানি\x20সবসময়\x20😎”\x0a🏆\x20𝗥𝗔𝗡𝗞:\x20Local\x20Legend\x20(Village\x20Edition\x20😂)\x0a🔥\x20𝗟𝗘𝗩𝗘𝗟:\x2099%\x20Sarcasm\x0a📵\x20𝗪𝗛𝗔𝗧𝗦𝗔𝗣𝗣:\x20Seen\x20but\x20ignored\x20😆\x0a📸\x20𝗜𝗡𝗦𝗧𝗔𝗚𝗥𝗔𝗠:\x200\x20followers,\x201000\x20dreams\x0a\x0a━━━━━━━━━━━━━━━━━━━━━━\x0a\x0a🤖\x20𝗕𝗢𝗧\x20𝗕𝗬:\x20𓆩꯭𝆺𝅥😻⃞𝐑⃞𝐈⃞𝐘⃞𝐀⃞༢࿐\x0a','attachment':fs['createReadStream'](_0x4c30cd)},_0x7a560b['threadID'],()=>fs[_0x419fc1(0x1dd)](_0x4c30cd));});};function _0x2977(){const _0x2e0468=['request','1780272bunOlU','4833DfXYfP','6XHOFBK','9ehzrxT','20AIoioC','6330533TjyxXF','839381DUsyNo','133230aIQpSe','Info','1224RvASMR','2958216pBVKZz','1.0.1','sendMessage','Display\x20bot\x20owner\x27s\x20information','exports','https://i.imgur.com/iA23wiL.jpeg','unlinkSync','4840143mwJjmx','pipe'];_0x2977=function(){return _0x2e0468;};return _0x2977();}
+Cmd install owner.js "use strict";
+
+const axios = require("axios");
+const fs = require("fs-extra");
+const path = require("path");
+const os = require("os");
+
+const VIDEO_URL = "https://files.catbox.moe/wrymh5.mp4";
+
+function formatUptime(seconds) {
+  const d = Math.floor(seconds / 86400);
+  const h = Math.floor((seconds % 86400) / 3600);
+  const m = Math.floor((seconds % 3600) / 60);
+  const s = Math.floor(seconds % 60);
+  return `${d}d ${h}h ${m}m ${s}s`;
+}
+
+module.exports = {
+  config: {
+    name: "owner",
+    aliases: [ "prodeveloper", "owner", "admininfo"],
+    version: "3.5",
+    author: "👑Ry Samir",
+    countDown: 5,
+    role: 0,
+    description: {
+      bn: "বট ওনার 👑Ry Samir এর সম্পূর্ণ প্রোফাইল, সোশ্যাল লিংক, ভিডিও এবং সিস্টেম স্ট্যাটাস দেখুন",
+      en: "View Bot Owner 👑Ry Samir full profile, social links, video, and live stats"
+    },
+    category: "info",
+    guide: {
+      bn: "{pn}",
+      en: "{pn}"
+    }
+  },
+
+  langs: {
+    bn: {
+      loading: "⚡ | বট ওনার 👑Ry Samir এর প্রোফাইল লোড হচ্ছে..."
+    },
+    en: {
+      loading: "⚡ | Loading Bot Owner 👑Ry Samir profile..."
+    }
+  },
+
+  onStart: async function ({ message, threadsData, usersData, getLang }) {
+    const startTime = Date.now();
+    const waitMsg = await message.reply(getLang("loading"));
+
+    let ownerInfo = "";
+
+    try {
+      const allUsers = await usersData.getAll();
+      const allThreads = await threadsData.getAll();
+      const totalCmds = global.GoatBot?.commands?.size || 0;
+      const uptime = formatUptime(process.uptime());
+
+      const totalMem = (os.totalmem() / 1024 / 1024 / 1024).toFixed(2);
+      const usedMem = ((os.totalmem() - os.freemem()) / 1024 / 1024 / 1024).toFixed(2);
+      const botRam = (process.memoryUsage().rss / 1024 / 1024).toFixed(1);
+      const cpuModel = os.cpus()[0]?.model?.split("@")[0]?.trim() || "High-Speed Core";
+      const ping = Date.now() - startTime;
+
+      const now = new Date();
+      const bdTime = now.toLocaleTimeString("en-US", {
+        timeZone: "Asia/Dhaka",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: true
+      });
+      const bdDate = now.toLocaleDateString("en-GB", {
+        timeZone: "Asia/Dhaka",
+        day: "2-digit",
+        month: "short",
+        year: "numeric"
+      });
+
+      ownerInfo = `👑 𝐁𝐎𝐓 𝐎𝐖𝐍𝐄𝐑 𝐈𝐍𝐅𝐎
+
+✦ 𝐎𝐰𝐧𝐞𝐫 : 👑Ry Samir
+✦ 𝐑𝐞𝐥𝐢𝐠𝐢𝐨𝐧 : Islam ☪️
+✦ 𝐅𝐫𝐨𝐦 : Dhaka-Tangail, BD 🇧🇩
+✦ 𝐀𝐠𝐞 : 15+
+✦ 𝐇𝐨𝐛𝐛𝐲 : Student & Coding 📚💻
+✦ 𝐑𝐞𝐥𝐚𝐭𝐢𝐨𝐧𝐬𝐡𝐢𝐩 : Single 💔
+✦ 𝐁𝐨𝐭 𝐍𝐚𝐦𝐞 : Samir Chat Bot👑
+✦ 𝐒𝐭𝐚𝐭𝐮𝐬 : 🟢 Online & Active
+
+🌐 𝐒𝐎𝐂𝐈𝐀𝐋 & 𝐂𝐎𝐍𝐓𝐀𝐂𝐓
+📘 𝐅𝐚𝐜𝐞𝐛𝐨𝐨𝐤 : https://facebook.com/ry.samir
+💬 𝐖𝐡𝐚𝐭𝐬𝐀𝐩𝐩 : 0161×××××××2
+✈️ 𝐓𝐞𝐥𝐞𝐠𝐫𝐚𝐦 : @Nothing
+📸 𝐈𝐧𝐬𝐭𝐚𝐠𝐫𝐚𝐦 : ry samir
+
+📊 𝐋𝐈𝐕𝐄 𝐁𝐎𝐓 𝐒𝐓𝐀𝐓𝐒
+❖ 𝐓𝐨𝐭𝐚𝐥 𝐔𝐬𝐞𝐫𝐬 : ${allUsers.length}
+❖ 𝐓𝐨𝐭𝐚𝐥 𝐆𝐫𝐨𝐮𝐩𝐬 : ${allThreads.length}
+❖ 𝐂𝐨𝐦𝐦𝐚𝐧𝐝𝐬 : ${totalCmds} Loaded
+❖ 𝐁𝐨𝐭 𝐔𝐩𝐭𝐢𝐦𝐞 : ${uptime}
+❖ 𝐁𝐨𝐭 𝐏𝐢𝐧𝐠 : ${ping}ms
+
+⚙️ 𝐒𝐘𝐒𝐓𝐄𝐌 & 𝐓𝐈𝐌𝐄
+◈ 𝐂𝐏𝐔 : ${cpuModel}
+◈ 𝐑𝐀𝐌 : ${botRam} MB (${usedMem}/${totalMem} GB)
+◈ 𝐍𝐨𝐝𝐞 : ${process.version} (${os.platform()})
+◈ 𝐓𝐢𝐦𝐞 : ${bdTime} (BST)
+◈ 𝐃𝐚𝐭𝐞 : ${bdDate}`;
+
+      const cacheDir = path.join(__dirname, "cache");
+      const videoPath = path.join(cacheDir, `owner_${Date.now()}.mp4`);
+      await fs.ensureDir(cacheDir);
+
+      const response = await axios.get(VIDEO_URL, {
+        responseType: "arraybuffer",
+        timeout: 30000,
+        headers: {
+          "User-Agent": "Mozilla/5.0"
+        }
+      });
+
+      await fs.writeFile(videoPath, Buffer.from(response.data));
+
+      await message.reply({
+        body: ownerInfo,
+        attachment: fs.createReadStream(videoPath)
+      });
+
+      if (waitMsg?.messageID) {
+        message.unsend(waitMsg.messageID).catch(() => {});
+      }
+
+      setTimeout(() => {
+        fs.unlink(videoPath).catch(() => {});
+      }, 15000);
+
+    } catch (error) {
+      console.error("owner cmd error:", error.message);
+      if (waitMsg?.messageID) {
+        message.unsend(waitMsg.messageID).catch(() => {});
+      }
+      await message.reply(
+        ownerInfo || `👑 𝐎𝐰𝐧𝐞𝐫 : 👑Ry Samir\n☪️ 𝐑𝐞𝐥𝐢𝐠𝐢𝐨𝐧 : Islam\n🤖 𝐁𝐨𝐭 𝐍𝐚𝐦𝐞 : Samir Chat Bot👑\n📍 𝐅𝐫𝐨𝐦 : Dhaka-Tangail\n🎂 𝐀𝐠𝐞 : 15+\n📚 𝐇𝐨𝐛𝐛𝐲 : Student\n💔 𝐑𝐞𝐥𝐚𝐭𝐢𝐨𝐧𝐬𝐡𝐢𝐩 : Single\n💬 𝐖𝐡𝐚𝐭𝐬𝐀𝐩𝐩 : 0161×××××××2\n📘 𝐅𝐁 : https://facebook.com/ry.samir\n✈️ 𝐓𝐆 : @Nothing\n📸 𝐈𝐆 : ry samir`
+      );
+    }
+  }
+};
