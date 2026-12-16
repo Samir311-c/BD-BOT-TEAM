@@ -1,37 +1,195 @@
-╔══════════════════════════════════════════════╗
-║  ⚠️ এই সব লেখা কেটে দিয়ে আপনার ফেসবুক        ║
-║  আইডির কুকি অ্যাড করুন এখানে।                 ║
-╚══════════════════════════════════════════════╝
-
-🔐 সতর্কতা (আগে পড়ুন)
-• আপনার ফেসবুক কুকি কারও সাথে শেয়ার করবেন না। কুকি দিয়ে আপনার আইডিতে পাসওয়ার্ড ছাড়াই ঢোকা যায়।
-• কুকি কোনো পাবলিক জায়গায়, স্ক্রিনশটে বা পাবলিক ফর্কে রাখবেন না।
-• সম্ভব হলে মূল আইডির বদলে আলাদা একটি আইডি ব্যবহার করুন।
-
-📋 ব্যবহারের নিয়ম (ধাপে ধাপে)
-
-ধাপ ১: ফর্ক করুন
-প্রজেক্টটি আপনার অ্যাকাউন্টে Fork করুন এবং ফর্কটি Private রাখুন।
-
-ধাপ ২: ফেসবুক কুকি সংগ্রহ করুন
-• ব্রাউজারে ফেসবুকে লগইন করুন।
-• Developer Tools বা কুকি এক্সটেনশন দিয়ে কুকি কপি করুন।
-
-ধাপ ৩: কুকি বসান
-• [cookie.txt / config ফাইল] খুলুন।
-• আগের লেখা মুছে আপনার কুকি পেস্ট করুন।
-• ফাইল Save করুন।
-
-ধাপ ৪: UID বসান
-• [uid.txt / config ফাইল] খুলুন।
-• নির্ধারিত জায়গায় [UID] বসান। প্রতি লাইনে একটি করে UID দিন।
-• Save করুন।
-
-ধাপ ৫: রান করুন
-• Run বাটনে ক্লিক করুন, অথবা টার্মিনালে লিখুন:
-  [python main.py]
-• আউটপুটে সফল মেসেজ দেখা গেলে কাজ হচ্ছে।
-
-❗ সমস্যা হলে
-• কুকি এক্সপায়ার হয়ে গেলে ধাপ ২ থেকে আবার নতুন কুকি নিন।
-• UID ভুল হলে ধাপ ৪ আবার চেক করুন।
+[
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1831600264.361008,
+        "hostOnly": false,
+        "httpOnly": true,
+        "name": "ps_l",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "1"
+    },
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1831854498.027984,
+        "hostOnly": false,
+        "httpOnly": true,
+        "name": "datr",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "SBAca3bSmq6jKs9EqwGxNDP-"
+    },
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1805161157.927984,
+        "hostOnly": false,
+        "httpOnly": true,
+        "name": "fr",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "1Y0YooiPCnsRlJ8qc.AWebkz9npqaJHeMIllxh75vH88OgC6tvyBIXlMrvOu7nt5O-1JM.BrIeOY..AAA.0.0.BrIevH.AWeOovtEI4UXs3KmhHJcWjgRaoU"
+    },
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1802569159,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "vpd",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "v1%3B608x360x2.4740447998046875"
+    },
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1828920356.319891,
+        "hostOnly": false,
+        "httpOnly": true,
+        "name": "xs",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "46%3A0VWlqOF5QKZxYg%3A2%3A1797384355%3A-1%3A-1"
+    },
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1828921159,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "fbl_st",
+        "path": "/",
+        "sameSite": "strict",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "101031669%3BT%3A29956419"
+    },
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1797824089.629323,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "locale",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "bn_IN"
+    },
+    {
+        "domain": ".facebook.com",
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "m_pixel_ratio",
+        "path": "/",
+        "sameSite": null,
+        "secure": true,
+        "session": true,
+        "storeId": null,
+        "value": "3.3000001907348633"
+    },
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1828920356.316511,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "c_user",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "61597577070206"
+    },
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1797986077,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "dpr",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "3.3000001907348633"
+    },
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1831945157.929234,
+        "hostOnly": false,
+        "httpOnly": true,
+        "name": "pas",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "61597366835151%3ANnPkOhMgjY%2C61597327416829%3Am1ZyTksCp9%2C61597224071616%3AhpZ5L9VEEh%2C61597677652231%3AgJOmqON0Mi%2C61597577070206%3AaNy56S1gT3%2C61597434666933%3Amqh2QRq4jf%2C61597238027795%3A30NSU89J3W"
+    },
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1831600264.361691,
+        "hostOnly": false,
+        "httpOnly": true,
+        "name": "ps_n",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "1"
+    },
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1831944356.319295,
+        "hostOnly": false,
+        "httpOnly": true,
+        "name": "sb",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "SBAca5cgbDgmxJ_-wzXQ0Hij"
+    },
+    {
+        "domain": ".facebook.com",
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "wd",
+        "path": "/",
+        "sameSite": null,
+        "secure": true,
+        "session": true,
+        "storeId": null,
+        "value": "360x780"
+    },
+    {
+        "domain": ".facebook.com",
+        "expirationDate": 1805161159,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "wl_cbv",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "v2%3Bclient_version%3A3396%3Btimestamp%3A1797385159"
+    }
+]
